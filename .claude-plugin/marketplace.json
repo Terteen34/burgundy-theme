@@ -1,0 +1,5 @@
+{
+  "name": "burgundy-theme",
+  "owner": { "name": "Terteen34" },
+  "plugins": [{ "name": "burgundy-theme", "source": "./" }]
+}
